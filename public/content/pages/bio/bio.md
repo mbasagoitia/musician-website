@@ -11,6 +11,6 @@ bio_image: /images/image0.png
 
 <p>She taught violin at Centro Andino para la Educación y la Cultura (CApEC) in Tilcara, Argentina (2008–2010), and Flourish Music Academy in Greeley, Colorado (2017–2019). She has also coached orchestral sectionals for the Denver School of the Arts, Denver Young Artists Symphony, and Cherry Creek Honor Orchestra, among other programs. From 2019 to 2022, she served as Orchestra Director at Horizon Middle School (Clint ISD) in El Paso, Texas, where she established the school's orchestra program. Under her direction, the program earned a Superior rating at its first UIL Concert and Sight-Reading Contest. Additionally, Belén taught violin and viola at the Kreismusikschule Kaiserslautern in Germany, where she also served as Assistant Director and Upper Strings Coach for the Youth Symphony Orchestra of Kaiserslautern County. </p>
 
-Belén currently teaches and performs in South Central Texas and serves as Orchestra Director at Pieper High School (Comal ISD) in San Antonio, Texas.
+Belén currently performs in South Central Texas and serves as Orchestra Director at Pieper High School (Comal ISD) in San Antonio, Texas.
 
  </p>
